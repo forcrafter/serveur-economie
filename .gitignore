@@ -1,0 +1,13 @@
+# Never publish the server, the world, keys or logs
+*.jar
+world*/
+logs/
+*.log
+.env
+*.key
+server.properties
+whitelist.json
+ops.json
+banned-*.json
+usercache.json
+playit*
