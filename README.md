@@ -22,7 +22,7 @@
 | Document | What is inside |
 |---|---|
 | [Features](docs/FEATURES.md) | Everything players can do, with the main commands |
-| [Economy](docs/ECONOMY.md) | How money, prices, the shop, sellwands-style selling, orders and gems work |
+| [Economy](docs/ECONOMY.md) | How money, prices, the shop, selling, orders and gems work |
 | [Ranks](docs/RANKS.md) | Staff and supporter ranks, tags, colors and perks |
 | [PvP](docs/PVP.md) | Mace and Crystal arenas, bounties, combat rules |
 | [CrafterDJ](docs/CRAFTERDJ.md) | The music DJ at spawn: how it works and its commands |
