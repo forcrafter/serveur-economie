@@ -4,6 +4,25 @@ How the server grew, from the first version to the current state. Dates are in D
 
 ## Latest
 
+### Dec 23: Balance pass and new tools
+- **Price rebalance**: sell values, shop prices and the enchant/potion price tables were adjusted again.
+- **`/leave`**: leave the parkour and go back to the spawn.
+- **`/sellaxe`**: staff can hand out the Sell Axe.
+- **Market reset tool** for the owners, to wipe the auction house and orders (for example after a test phase).
+- **Moderation**: staff can now record rule breaks and apply escalating bans, with a history of how many times a player was banned.
+- Command list regenerated and checked.
+
+### Dec 22: Fourteen-point pass
+- **`/setspawn`** (owner): choose exactly where players arrive at the spawn. A full spawn rebuild never overwrites it.
+- **Sell Axe** now leaves the chest in place and only sells what is inside.
+- **`/sell` and shulker boxes**: an empty shulker sells for its own price. A full one sells its contents and you keep the box.
+- **Shop**: inventory full no longer blocks a purchase; the rest drops on the ground. The *Gear* category became **PvP**, with new buy prices. A couple of prices were corrected so that buying and selling could never make a profit.
+- **Crates**: Epic and Legendary rewards reworked.
+- **Homes**: Crafter+ 12, Crafter++ 21, Crafter+++ and Owner 35.
+- **`/guide`**: shows the size of the world borders. Two new NPCs: a **Discord** NPC with a clickable link and a **Guide** NPC.
+- Smaller, cleaner welcome sign at the spawn.
+- Anti-dupe checks re-verified, including a guard for teleporting on mounts with an inventory.
+
 ### Dec 21: Economy, DJ and polish
 - **Economy update**: imported a community price guide for Minecraft 1.21 for every obtainable item. Exact prices for enchanted books and potions. The `Worth` tooltip and `/value` use the exact value.
 - **CrafterDJ**: the music DJ plugin was added to the server.

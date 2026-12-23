@@ -61,6 +61,7 @@ The server has its own Discord with announcements, updates, a ticket system, sup
 
 - Everything described in this repository is implemented.
 - Features are built and tested in a **sandbox server with scripted bots** (menus, crates, economy, PvP arenas, teams and more). Live playtests with real Java and Bedrock players are the next step.
+- The **Bedrock connection** still has to be confirmed with a real Bedrock client.
 - Next steps: playtest with Java and Bedrock players, choose a host, pre-generate the map, public launch.
 
 ## License

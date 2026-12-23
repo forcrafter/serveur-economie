@@ -21,10 +21,10 @@ Staff use a dedicated **staff mode** before using moderation commands. Each rank
 | Rank | Tag | Homes | Auction slots | Order slots | Notes |
 |---|---|---|---|---|---|
 | Member | none | 5 | 5 | 5 | Everyone |
-| Crafter+ | `+` | 10 | 18 | 18 | Daily gems anywhere |
-| Crafter++ | `++` | 20 | 27 | 27 | Ender chest command |
-| Crafter+++ | `+++` | 30 | 54 | 54 | Best perks |
-| Media | `[MEDIA]` | 30 | 54 | 54 | Same perks as `+++`, for content creators |
+| Crafter+ | `+` | 12 | 18 | 18 | Daily gems anywhere |
+| Crafter++ | `++` | 21 | 27 | 27 | Ender chest command |
+| Crafter+++ | `+++` | 35 | 54 | 54 | Best perks |
+| Media | `[MEDIA]` | 35 | 54 | 54 | Same perks as `+++`, for content creators |
 
 Supporter ranks last **30 days** and are granted in the server store. Members can earn **Media** by streaming or posting videos: one of the published requirements (viewer count or video views) is enough. The requirements are shown in game with `/media`.
 

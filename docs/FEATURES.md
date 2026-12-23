@@ -5,9 +5,9 @@ Everything players can do on CrafterSMP. All menus and messages are in English a
 ## Spawn
 
 - A **floating cherry-blossom island** with a golden compass rose, a three-tier fountain and a floating server title.
-- **NPCs** that open the main menus (shop, auction house, orders, leaderboards, ranks, crates) and look at the player as they walk by.
+- **NPCs** that open the main menus (shop, auction house, orders, leaderboards, ranks, crates, Discord link, server guide) and look at the player as they walk by.
 - **Double jump** to fly around the spawn.
-- **Parkour** between small islands, with checkpoints, a live timer and a **top 10 leaderboard** of the best times.
+- **Parkour** between small islands, with checkpoints, a live timer and a **top 10 leaderboard** of the best times. `/leave` takes you back to the spawn.
 - **Two portals**: the Survival Portal (random teleport into the survival world) and the PvP Arena portal.
 - **Crates** with an aura of particles, placed close to the arrival point.
 - The spawn can be **updated without being rebuilt**: when the design changes, the plugin applies only the difference at the next start.
@@ -16,8 +16,8 @@ Everything players can do on CrafterSMP. All menus and messages are in English a
 
 See [Economy](ECONOMY.md) for how it works.
 
-- `/shop`: buy items from a clean category menu.
-- `/sell`: sell the item in your hand or everything in your inventory.
+- `/shop`: buy items from a clean category menu (End, Nether, PvP, Food, Redstone).
+- `/sell`: sell the item in your hand or everything in your inventory. Shulker boxes sell their contents and you keep the box.
 - `/value`: browse the sell value of every obtainable item, A to Z, with search and sorting.
 - `/ah`: the auction house, with search and sorting.
 - `/orders`: post a buy order (item, quantity, price per piece) so other players can fill it.
@@ -34,7 +34,7 @@ See [Economy](ECONOMY.md) for how it works.
 - **Gem Crate**: you *pick* your reward among powerful, time-limited tools:
   - a 3x3 pickaxe,
   - an axe that fells a whole tree,
-  - an axe that **sells the contents of chests** you break.
+  - an axe that **sells the contents of chests** you break (the chest stays in place).
 
 ## Spawners
 
@@ -77,4 +77,4 @@ A **DJ** at the spawn plays music for everyone nearby. See [CrafterDJ](CRAFTERDJ
 
 - A dedicated **staff mode** with a clear set of moderation tools, split by rank (see [Ranks](RANKS.md)).
 - **Maintenance mode**, scheduled and announced **restarts**, a world border, and an auto-generated command list.
-- **Discord** integration through links in game (`/discord`, `/store`, `/vote`).
+- **Discord** integration through links in game (`/discord`, `/store`, `/vote`), and `/guide` for the world border sizes.
